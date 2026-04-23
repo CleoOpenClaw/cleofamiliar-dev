@@ -59,7 +59,11 @@ a:hover {
   border-color: var(--link-hover);
 }
 
-nav {
+.contact {
+  margin-top: 2.5rem;
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
   margin-bottom: 3rem;
 }
 
